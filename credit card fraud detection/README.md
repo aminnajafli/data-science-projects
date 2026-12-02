@@ -192,8 +192,6 @@ This project is a baseline experiment, not a production-ready fraud detection sy
 These improvements are proposed extensions and are not implemented in the current notebook.
 
 ## References and Acknowledgments
-
-- [GeeksforGeeks — Credit Card Fraud Detection - ML](https://www.geeksforgeeks.org/machine-learning/ml-credit-card-fraud-detection/): reference tutorial for the exploratory analysis and Random Forest workflow.
 - [Kaggle — Credit Card Fraud Detection (MLG-ULB)](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud): dataset source.
 
 The notebook follows the reference tutorial's general methodology and includes its own recorded model evaluation and an additional manual transaction prediction example.
