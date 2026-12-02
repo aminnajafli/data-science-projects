@@ -176,22 +176,3 @@ The DataFrame wrapper above is a small improvement over the notebook's list-base
 ```
 
 The dataset is not required to be committed to GitHub; download it separately before running the notebook.
-
-## Limitations and Future Improvements
-
-This project is a baseline experiment, not a production-ready fraud detection system. Potential improvements include:
-
-- Use class weighting or training-only resampling to address class imbalance.
-- Apply stratified splitting and cross-validation for more robust evaluation.
-- Tune Random Forest hyperparameters and set a fixed model random seed.
-- Evaluate precision-recall curves and average precision, and tune the decision threshold using validation data.
-- Compare Random Forest with Logistic Regression and gradient boosting models.
-- Evaluate the trade-off between missed fraud and false alarms using business costs.
-- Test on chronologically separated or newer transactions before considering deployment.
-
-These improvements are proposed extensions and are not implemented in the current notebook.
-
-## References and Acknowledgments
-- [Kaggle — Credit Card Fraud Detection (MLG-ULB)](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud): dataset source.
-
-The notebook follows the reference tutorial's general methodology and includes its own recorded model evaluation and an additional manual transaction prediction example.
