@@ -4,7 +4,6 @@ This project explores historical Bitcoin market data and uses supervised machine
 
 > **Important:** Despite the project title, this notebook does not predict an exact Bitcoin price. It performs a **binary classification task**: it predicts whether the next day's closing price will be higher than the current day's closing price.
 
-The project is adapted from the [GeeksforGeeks tutorial: Bitcoin Price Prediction using Machine Learning in Python](https://www.geeksforgeeks.org/machine-learning/bitcoin-price-prediction-using-machine-learning-in-python/).
 
 ## Project Objective
 
